@@ -1,8 +1,8 @@
 :root {
-  --panel-color: rgba(92, 196, 173, 0.2);
-  --panel-border-color: rgba(220, 252, 231, 0.17);
-  --book-color: rgb(62, 208, 176);
-  --badge-color: var(--SmartThemeBodyColor);
+  --stwii-panel-color: rgba(92, 196, 173, 0.2);
+  --stwii-panel-border-color: rgba(220, 252, 231, 0.17);
+  --stwii-book-color: rgb(62, 208, 176);
+  --stwii-badge-color: var(--SmartThemeBodyColor);
 }
 .stwii--trigger {
   position: absolute;
@@ -18,8 +18,9 @@
 }
 
 .stwii--trigger:before {
-  color: var(--book-color);
+  color: var(--stwii-book-color) !important;
 }
+
 .stwii--trigger:not([data-stwii--badge-count="0"]):hover::after {
   opacity: 1;
 }
@@ -32,7 +33,7 @@
   font-weight: bold;
   font-family: var(--mainFontFamily);
   color: #ffffff;
-  background: var(--SmartThemeBodyColor);
+  background: var(--stwii-badge-color, #EE5396);
   line-height: 1;
   padding: 0.2em;
   border-radius: 50%;
@@ -57,7 +58,7 @@
   filter: drop-shadow(1px 1px 2px rgba(18, 96, 79, 0.55));
   z-index: 30000;
   overflow: auto;
-  border: 1px solid var(--panel-border-color);
+  border: 1px solid var(--stwii-panel-border-color);
   border-radius: 5px;
   aspect-ratio: unset;
   padding: 0.8em;
@@ -68,7 +69,7 @@
   font-size: small;
   max-width: 80dvw !important;
   max-height: 70dvh !important;
-  background: var(--panel-color);
+  background: var(--stwii-panel-color);
   position: fixed;
   margin-bottom: -10px !important;
 }
@@ -149,7 +150,7 @@
   padding-left: 5px;
   padding-right: 5px;
   font-style: italic;
-  background-color: color-mix(in srgb, var(--panel-color) 60%, black);
+  background-color: color-mix(in srgb, var(--stwii-panel-color) 60%, black);
 }
 
 .stwii--entry.stwii--messages {
