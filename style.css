@@ -18,8 +18,9 @@
 }
 
 .stwii--trigger:before {
-  color: var(--book-color);
+  color: var(--book-color) !important;
 }
+
 .stwii--trigger:not([data-stwii--badge-count="0"]):hover::after {
   opacity: 1;
 }
